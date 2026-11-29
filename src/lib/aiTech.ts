@@ -68,7 +68,7 @@ export const AI_TOPICS: AiTopic[] = [
       { id: "workflow", title: "The Workflow", intent: "요청 → 생성 → 확인 → 수정이 반복되는 실제 작업 흐름을 단계로 보여 줍니다.",
         plan: ["요청: 원하는 화면과 내용을 설명", "생성: AI가 코드 작성", "확인: 화면·빌드 검증", "수정: 피드백 반영 후 반복"] },
       { id: "this-site", title: "Building This Website", intent: "이 사이트의 구성과 사용한 기술, 배포 과정을 소개합니다.",
-        plan: ["사이트 구성: Journey · Petroleum Technology · AI Technology · Beyond the Field", "기술 스택: Next.js · TypeScript · GitHub · Vercel", "변경 → PR → 병합 → 자동 배포 흐름"] },
+        plan: ["사이트 구성: Journey · Petroleum Technology · AI Technology", "기술 스택: Next.js · TypeScript · GitHub · Vercel", "변경 → PR → 병합 → 자동 배포 흐름"] },
       { id: "numbers", title: "By the Numbers", intent: "GitHub 기록에서 집계한 실제 수치로 작업 규모를 보여 줍니다.",
         plan: ["PR·커밋 수 (GitHub 기록 기준)", "페이지·토픽 수", "작업 기간"] },
       { id: "lessons", title: "Lessons", intent: "바이브 코딩으로 작업하며 배운 점을 정리합니다.",

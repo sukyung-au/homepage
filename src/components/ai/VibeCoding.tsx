@@ -50,7 +50,6 @@ const SECTIONS: [string, string, string][] = [
   ["Journey", "/", "탐사부터 폐쇄까지, 하나의 필드 단면으로 보는 석유개발 5단계"],
   ["Petroleum Technology", "/technology", "지구물리 · 지질 · 저류공학 등 개발 과정에서 쓰이는 기술 지식"],
   ["AI Technology", "/ai-technology", "생성형 AI 활용, 바이브 코딩, 업무 자동화"],
-  ["Beyond the Field", "/beyond-the-field", "KNOC 인턴십 이야기 — 울산에서의 시간과 만난 사람들"],
 ];
 const STACK: [string, string][] = [
   ["Next.js 16", "App Router 기반 웹 프레임워크"],
