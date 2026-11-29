@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { ImageSlot } from "@/components/ds/ImageSlot";
 import { SiteHeader } from "@/components/ds/SiteHeader";
 import { SectionHead, sectionStyles as s } from "@/components/section/SectionPage";
 import { Eyebrow, sceneStyles as ss } from "@/components/site/scene";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { BEYOND, BEYOND_PHOTO_SLOTS } from "@/lib/beyond";
-import { SITE_LINKS } from "@/lib/site";
+import { SITE_LINKS, isHidden } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Beyond the Field — Oil & Gas Development",
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
 };
 
 export default function BeyondTheField() {
+  if (isHidden("beyond")) notFound();
   return (
     <main>
       <SiteHeader links={SITE_LINKS} active="beyond" position="relative" />
